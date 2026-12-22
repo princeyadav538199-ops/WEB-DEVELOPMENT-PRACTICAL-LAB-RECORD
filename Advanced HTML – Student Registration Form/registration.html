@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <header>
+        <h1>Student Registration</h1>
+        <p>Please complete the form to register.</p>
+    </header>
+
+    <main>
+        <form action="#" method="get">
+            <p>
+                <label for="full-name">Full name:</label>
+                <input type="text" id="full-name" name="name" required>
+            </p>
+
+            <p>
+                <label for="email">Email address:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone number:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </p>
+
+            <p>
+                <label for="date-of-birth">Date of birth:</label>
+                <input type="date" id="date-of-birth" name="date-of-birth" required>
+            </p>
+
+            <fieldset>
+                <legend>Gender:</legend>
+                <input type="radio" id="gender-female" name="gender" value="female" required>
+                <label for="gender-female">Female</label>
+
+                <input type="radio" id="gender-male" name="gender" value="male">
+                <label for="gender-male">Male</label>
+
+                <input type="radio" id="gender-other" name="gender" value="other">
+                <label for="gender-other">Other</label>
+            </fieldset>
+
+            <p>
+                <label for="course">Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Select a course</option>
+                    <option value="computer-science">Computer Science and Engineering</option>
+                    <option value="information-technology">Information Technology</option>
+                    <option value="electronics">Electronics and Communication Engineering</option>
+                    <option value="mechanical">Mechanical Engineering</option>
+                    <option value="civil">Civil Engineering</option>
+                </select>
+            </p>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+
+        <section>
+            <h2>Registered Students</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Name</th>
+                        <th scope="col">Roll Number</th>
+                        <th scope="col">Course</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Avinash Sharma</td>
+                        <td>107</td>
+                        <td>Computer Science and Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>Divakar Patel</td>
+                        <td>105</td>
+                        <td>Information Technology</td>
+                    </tr>
+                    <tr>
+                        <td>Rohit Kumar</td>
+                        <td>109</td>
+                        <td>Electronics and Communication Engineering</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
